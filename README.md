@@ -62,7 +62,6 @@ Using 10+ years of daily log returns for Citigroup (`C`), both models were fitte
 ---
 
 ## Project Visualizations
-*(Include a screenshot of your Matplotlib output graph here!)*
 
-```text
+
 ![Citi Return Distribution vs Risk Models](citi_var_plot.png)
